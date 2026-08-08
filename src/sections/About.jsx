@@ -43,14 +43,14 @@ export default function About() {
           {/* Name + Role + Bio + CTAs */}
           <div className="flex-1 flex flex-col justify-center text-center md:text-left">
             <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-[#1CD8D2] via-[#00bf8f] to-[#302b63]">
-              Gaurav Gupta
+              Ali Abdalla
             </h2>
             <p className="mt-2 text-lg sm:text-xl text-white/90 font-semibold">
-              Full Stack Developer
+              Full-Stack Software Developer
             </p>
 
             <p className="mt-4 text-gray-300 leading-relaxed text-base sm:text-lg max-w-2xl md:max-w-3xl">
-              I build scalable, modern applications with a strong focus on clean architecture, delightful UX, and performance. My toolkit spans Java, React, Next.js, TypeScript, Tailwind CSS, and FastAPI—bringing ideas to life from concept to production with robust APIs and smooth interfaces.
+              Motivated and results-driven Full-Stack Software Developer with strong knowledge of modern web development, backend systems, databases, and Generative AI. I am passionate about building scalable, user-friendly applications while applying solid problem-solving and analytical thinking.
             </p>
 
             {/* Quick stats */}
@@ -109,11 +109,12 @@ export default function About() {
               About Me
             </h3>
             <p className="text-gray-300 leading-relaxed text-base sm:text-lg">
-             I’m a Software Developer, Content Creator, and Web Developer — passionate about building fast, resilient applications and sharing coding insights on Instagram and YouTube.
+              Combining technical expertise with business management and leadership insight, I bring both creativity and strategic thinking to every digital product I build.
             </p>
             <p className="mt-4 text-gray-400 text-base sm:text-lg">
-              I love turning ideas into scalable, user‑friendly products that make an impact. 
+              Seeking opportunities as a Full-Stack Developer where I can contribute strong technical skills, business knowledge, and AI expertise while continuing to grow as a software engineer and create impactful digital products.
             </p>
+
           </motion.div>
         </div>
       </div>

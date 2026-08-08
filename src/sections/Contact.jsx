@@ -115,7 +115,31 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
           className="w-full md:w-1/2 bg-white/5 p-8 rounded-2xl shadow-lg border border-white/10"
         >
-          <h2 className="text-3xl font-bold mb-6">Let’s Work Together</h2>
+          <div className="mb-6 border-b border-white/10 pb-5">
+            <p className="text-sm uppercase tracking-[0.2em] text-cyan-300 mb-2">
+              Reach Out
+            </p>
+            <h2 className="text-3xl font-bold">Let’s Work Together</h2>
+
+            <div className="mt-5 space-y-3 text-sm text-gray-200">
+              <div className="flex items-center gap-3">
+                <span className="text-cyan-300 font-medium">Email:</span>
+                <a href="mailto:aliabdalla09zx@gmail.com" className="hover:text-cyan-300 transition-colors">
+                  aliabdalla09zx@gmail.com
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <span className="text-cyan-300 font-medium">Phone:</span>
+                <a href="tel:+250737615279" className="hover:text-cyan-300 transition-colors">
+                  0737615279
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <span className="text-cyan-300 font-medium">Location:</span>
+                <span>Rwanda · Remote Opportunities</span>
+              </div>
+            </div>
+          </div>
 
           <form className="flex flex-col gap-5" onSubmit={handleSubmit}>
             {/* Name field */}
